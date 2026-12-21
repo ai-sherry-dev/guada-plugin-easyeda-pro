@@ -1,0 +1,41 @@
+GuaDa plugin: easyeda-pro
+=========================
+
+Plugin code (index.js, lib/, test/, manifest.json, assets/, README.md)
+is licensed under the MIT License (see LICENSE).
+
+Bundled third-party material
+----------------------------
+
+skills/easyeda-cli/ is the official "EasyEDA CLI Skill" published by the
+EasyEDA / JLCEDA organization, bundled unmodified:
+
+  Source : https://github.com/easyeda/easyeda-cli-skill
+  Commit : 0bbcd31e0903db6b4ca2db35129d8a68fea27bb0 (2026-12-09)
+  License: Apache-2.0 (see skills/easyeda-cli/LICENSE)
+
+Bundled files and SHA-256 (as fetched from the commit above):
+
+  74bb67442476ca3e0928eb4f4d6f6c262dd04db2ea1378bae2706ea2428a37fa  skills/easyeda-cli/SKILL.md
+  11afb5e0b89029ae88921040473c21c961fb3bf9767ff2011ce164f6e5360edf  skills/easyeda-cli/scripts/detect-easyeda-cli.cmd
+  07b6adef510c677bc4cb5d8cfce0142e8ec1b93c9134b533821c2a9b99873ec3  skills/easyeda-cli/scripts/detect-easyeda-cli.ps1
+  e3b009ef37490858f9610e864ae80c237bef7282cec75f44e977e631f44167cc  skills/easyeda-cli/scripts/detect-easyeda-cli.sh
+
+skills/easyeda-cli/README.md and LICENSE are also copied verbatim from the
+same commit. The GuaDa host adaptation notes shown to the model are injected
+at registration time by index.js; the upstream SKILL.md file is not modified.
+
+The plugin does not bundle or redistribute the EasyEDA Pro desktop client or
+its built-in CLI; it only locates and describes an installation that already
+exists on the user's machine.
+
+Plugin icon
+-----------
+
+assets/icon.svg reproduces the official JLCEDA / EasyEDA Pro brand mark (cloud
+and circuit-node glyph on #1871ff), derived from the official documentation
+logo at https://prodocs.lceda.cn/storage/logo/logo_cn_light.svg (the same
+glyph as https://prodocs.lceda.cn/favicon.ico), with the glyph re-laid-out as
+a 64x64 white-on-blue rounded-square app icon. The mark is a trademark of
+EasyEDA / JLCEDA and is used here only to identify the product this plugin
+integrates with.

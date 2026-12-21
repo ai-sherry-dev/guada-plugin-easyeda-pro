@@ -1,0 +1,14 @@
+{
+  "name": "guada-plugin-easyeda-pro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GuaDa plugin: drive the EasyEDA Pro desktop CLI through the official easyeda-cli skill",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check index.js && node --check lib/cli.js && node --check lib/config.js && node --check lib/detect.js && node --check lib/skill.js && node --check lib/status.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
