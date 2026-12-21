@@ -26,7 +26,7 @@ const { buildSkillDef } = require('./lib/skill');
 
 const PLUGIN_ID = 'easyeda-pro';
 const PLUGIN_NAME = '嘉立创EDA 专业版';
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 const SKILL_DIR_NAME = 'easyeda-cli';
 
 function clampNumber(value, min, max, fallback) {
@@ -42,7 +42,7 @@ class EasyEdaProPlugin {
       name: PLUGIN_NAME,
       version: VERSION,
       description: '通过嘉立创EDA专业版桌面客户端内置 CLI（lceda-pro / easyeda-pro）驱动原理图与 PCB 设计',
-      author: 'donggua-zen',
+      author: 'ai-sherry-dev',
       category: 'user',
       icon: 'assets/icon.svg',
       apiVersion: 6,
@@ -108,7 +108,7 @@ class EasyEdaProPlugin {
       const def = buildSkillDef({
         skillDir,
         version: VERSION,
-        author: 'EasyEDA (official easyeda-cli-skill); GuaDa port by donggua-zen',
+        author: 'EasyEDA (official easyeda-cli-skill); GuaDa port by ai-sherry-dev',
       });
       ctx.skills.register(def);
     } catch (error) {

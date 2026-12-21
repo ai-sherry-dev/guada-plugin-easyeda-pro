@@ -1,6 +1,6 @@
 {
   "name": "guada-plugin-easyeda-pro",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "GuaDa plugin: drive the EasyEDA Pro desktop CLI through the official easyeda-cli skill",
   "license": "MIT",

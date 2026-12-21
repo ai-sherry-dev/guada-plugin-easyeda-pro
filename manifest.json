@@ -1,9 +1,9 @@
 {
   "id": "easyeda-pro",
   "name": "嘉立创EDA 专业版",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "通过嘉立创EDA专业版桌面客户端内置 CLI（lceda-pro / easyeda-pro）驱动原理图与 PCB 设计：注册官方 easyeda-cli 技能，并提供只读环境状态工具",
-  "author": "donggua-zen",
+  "author": "ai-sherry-dev",
   "category": "user",
   "icon": "assets/icon.svg",
   "main": "index.js",

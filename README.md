@@ -32,7 +32,7 @@ local:D:/AI/guada_plugins/guada-plugin-easyeda-pro
 发布后：
 
 ```
-github:donggua-zen/guada-plugin-easyeda-pro
+github:ai-sherry-dev/guada-plugin-easyeda-pro
 ```
 
 在插件页启用即可；技能 `easyeda-cli` 与工具 `easyeda_status` 会随插件启停。
